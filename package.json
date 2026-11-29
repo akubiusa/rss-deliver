@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@book000/eslint-config": "1.17.5",
-    "@book000/node-utils": "1.26.49",
+    "@book000/node-utils": "1.26.50",
     "@types/node": "26.6.10",
     "canvas": "3.2.3",
     "cheerio": "1.2.0",
