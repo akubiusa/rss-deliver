@@ -210,8 +210,8 @@ importers:
         specifier: 5.12.1
         version: 5.12.1
       node-ical:
-        specifier: 0.27.6
-        version: 0.27.6
+        specifier: 0.27.7
+        version: 0.27.7
       pdfjs-dist:
         specifier: 6.5.438
         version: 6.5.438
@@ -1685,8 +1685,8 @@ packages:
   node-addon-api@7.1.1:
     resolution: {integrity: sha512-5m3bsyrjFWE1xf7nz7YXdN4udnVtXK6/Yfgn5qnahL6bCkf2yKt4k3nuTKAtT4r3IG8JNR2ncsIMdZuAzJjHQQ==}
 
-  node-ical@0.27.6:
-    resolution: {integrity: sha512-wtZkvE2Hbldw8tqu07a5INybNlP4TbjCLRjxse6FKmMpuhq9V9vNNFCJZ8SlU2rJ98uSGQ+pIdtqvECzPqb5Nw==}
+  node-ical@0.27.7:
+    resolution: {integrity: sha512-F7IVw0ba9N1+uuf6LTVbQwAmCkTtxEwEu3FOvB1LbmUbOEwqtQ4UrNofgTPvZ5V7v80Fy9k/CjVs3l/AQwI12g==}
     engines: {node: '>=22'}
 
   node-releases@2.0.66:
@@ -3441,7 +3441,7 @@ snapshots:
 
   node-addon-api@7.1.1: {}
 
-  node-ical@0.27.6:
+  node-ical@0.27.7:
     dependencies:
       rrule-temporal: 2.3.0
       temporal-polyfill: 1.0.8
