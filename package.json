@@ -17,10 +17,10 @@
   "scripts": {
     "start": "tsx ./src/main.ts",
     "dev": "tsx watch ./src/main.ts",
-    "fix": "run-z fix:prettier,fix:eslint",
+    "fix": "run-s fix:prettier fix:eslint",
     "fix:eslint": "eslint . -c eslint.config.mjs --fix",
     "fix:prettier": "prettier --write src",
-    "lint": "run-z lint:prettier,lint:eslint,lint:tsc",
+    "lint": "run-p lint:prettier lint:eslint lint:tsc",
     "lint:eslint": "eslint . -c eslint.config.mjs",
     "lint:prettier": "prettier --check src",
     "lint:tsc": "tsc",
@@ -36,9 +36,9 @@
     "fast-xml-builder": "1.3.2",
     "fast-xml-parser": "5.12.1",
     "node-ical": "0.27.7",
+    "npm-run-all2": "9.1.0",
     "pdfjs-dist": "6.5.438",
     "prettier": "3.10.1",
-    "run-z": "2.1.0",
     "sharp": "0.35.6",
     "tsx": "4.23.15",
     "typescript": "6.0.3"
