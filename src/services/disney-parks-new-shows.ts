@@ -158,6 +158,8 @@ export function parseWordPressFeed(
 ): Candidate[] {
   const parser = new XMLParser({
     ignoreAttributes: false,
+    // Keep htmlEntities: a custom entityDecoder would replace the parser's built-in one and drop its entity expansion limits for untrusted remote feeds.
+    // eslint-disable-next-line @typescript-eslint/no-deprecated
     htmlEntities: true,
     isArray: (name) => name === 'item' || name === 'category',
   })
