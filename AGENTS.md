@@ -21,8 +21,8 @@ The published site is also an input: the previous feed (`<ServiceClassName>.xml`
 pnpm install        # install dependencies (other package managers are rejected by preinstall)
 pnpm start          # run src/main.ts once with tsx (real requests; writes ./output)
 pnpm dev            # same with tsx watch
-pnpm lint           # run-z: prettier --check src, eslint, tsc
-pnpm fix            # run-z: prettier --write src, eslint --fix
+pnpm lint           # run-p: prettier --check src, eslint, tsc
+pnpm fix            # run-s: prettier --write src, eslint --fix
 pnpm exec tsx src/verify/disney-parks-new-shows.ts   # offline verification of DisneyParksNewShows (fixtures only)
 ```
 
